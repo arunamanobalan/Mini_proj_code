@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@media (min-width: 768px) {
+  .box {
+    display: flex;
+  }
+}
+
+.nav-btn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-btn:hover {
+  background: linear-gradient(to right, #3b82f6, #a855f7);
+  color: white;
+}
